@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#7c3aed,#2563eb);
+
+    padding:20px;
+
+}
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.card{
+
+    width:600px;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.card h1{
+
+    margin-bottom:30px;
+
+}
+
+.quote-box{
+
+    min-height:180px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#eef4ff;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+}
+
+#quote{
+
+    font-size:22px;
+
+    font-style:italic;
+
+    color:#222;
+
+    line-height:1.7;
+
+    transition:.4s;
+
+}
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+button{
+
+    flex:1;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+#generateBtn{
+
+    background:#2563eb;
+
+}
+
+#generateBtn:hover{
+
+    background:#1d4ed8;
+
+}
+
+#copyBtn{
+
+    background:#16a34a;
+
+}
+
+#copyBtn:hover{
+
+    background:#15803d;
+
+}
+
+@media(max-width:600px){
+
+.card{
+
+width:100%;
+
+padding:25px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+#quote{
+
+font-size:18px;
+
+}
+
+}

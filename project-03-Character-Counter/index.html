@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Counter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>📝 Character Counter</h1>
+
+            <p>Type something below...</p>
+
+            <textarea
+                id="textInput"
+                maxlength="500"
+                placeholder="Start typing here..."></textarea>
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+            <div class="info">
+
+                <div class="box">
+                    <h2 id="characters">0</h2>
+                    <span>Characters</span>
+                </div>
+
+                <div class="box">
+                    <h2 id="words">0</h2>
+                    <span>Words</span>
+                </div>
+
+                <div class="box">
+                    <h2 id="lines">0</h2>
+                    <span>Lines</span>
+                </div>
+
+                <div class="box">
+                    <h2 id="remaining">500</h2>
+                    <span>Remaining</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
