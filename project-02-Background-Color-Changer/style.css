@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+  background: #2563eb;
+}
+
+.container {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 420px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.card h1 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.color-box {
+  height: 80px;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+  transition: 0.4s;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#changeBtn {
+  background: #16a34a;
+}
+
+#changeBtn:hover {
+  background: #15803d;
+}
+
+#copyBtn {
+  background: #2563eb;
+}
+
+#copyBtn:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 500px) {
+  .card {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .color-box {
+    font-size: 18px;
+  }
+}

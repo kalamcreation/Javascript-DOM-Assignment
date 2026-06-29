@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Number Guessing Game</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>🎯 Number Guessing Game</h1>
+
+<p>Guess a number between <strong>1 - 100</strong></p>
+
+<input
+type="number"
+id="guessInput"
+placeholder="Enter your guess"
+min="1"
+max="100">
+
+<button id="checkBtn">
+Check Guess
+</button>
+
+<button id="restartBtn">
+Restart Game
+</button>
+
+<div class="result">
+
+<h2 id="message">
+Start Guessing...
+</h2>
+
+<p>
+Attempts :
+<span id="attempts">
+0
+</span>
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
