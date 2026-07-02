@@ -1,64 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gradient Generator</title>
+    <link rel="stylesheet" href="style.css" />
 
-    <link rel="stylesheet" href="style.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>🎨 Gradient Generator</h1>
 
-</head>
+        <div class="preview" id="preview"></div>
 
-<body>
+        <div class="colors">
+          <div class="color-box">
+            <p>Color 1</p>
+            <h3 id="color1">#000000</h3>
+          </div>
 
-<div class="container">
+          <div class="color-box">
+            <p>Color 2</p>
+            <h3 id="color2">#FFFFFF</h3>
+          </div>
+        </div>
 
-<div class="card">
+        <textarea id="cssCode" readonly></textarea>
 
-<h1>🎨 Gradient Generator</h1>
+        <div class="buttons">
+          <button id="generateBtn">Generate Gradient</button>
+          <button id="copyBtn">Copy CSS</button>
+        </div>
+      </div>
+    </div>
 
-<div class="preview" id="preview"></div>
-
-<div class="colors">
-
-<div class="color-box">
-<p>Color 1</p>
-<h3 id="color1">#000000</h3>
-</div>
-
-<div class="color-box">
-<p>Color 2</p>
-<h3 id="color2">#FFFFFF</h3>
-</div>
-
-</div>
-
-<textarea id="cssCode" readonly></textarea>
-
-<div class="buttons">
-
-<button id="generateBtn">
-Generate Gradient
-</button>
-
-<button id="copyBtn">
-Copy CSS
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-<script src="script.js"></script>
-
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>

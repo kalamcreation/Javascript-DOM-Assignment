@@ -1,60 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
 
-<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<meta charset="UTF-8">
+    <title>Stopwatch</title>
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
 
-<title>Stopwatch</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-<link rel="stylesheet" href="style.css">
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>⏱ Stopwatch</h1>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <div id="display">00:00:00</div>
 
-</head>
+        <div class="buttons">
+          <button id="startBtn">Start</button>
 
-<body>
+          <button id="stopBtn">Stop</button>
 
-<div class="container">
+          <button id="resetBtn">Reset</button>
 
-<div class="card">
+          <button id="lapBtn">Lap</button>
+        </div>
 
-<h1>⏱ Stopwatch</h1>
+        <div class="lap-container">
+          <h3>Lap Times</h3>
 
-<div id="display">
+          <ul id="laps"></ul>
+        </div>
+      </div>
+    </div>
 
-00:00:00
-
-</div>
-
-<div class="buttons">
-
-<button id="startBtn">Start</button>
-
-<button id="stopBtn">Stop</button>
-
-<button id="resetBtn">Reset</button>
-
-<button id="lapBtn">Lap</button>
-
-</div>
-
-<div class="lap-container">
-
-<h3>Lap Times</h3>
-
-<ul id="laps"></ul>
-
-</div>
-
-</div>
-
-</div>
-
-<script src="script.js"></script>
-
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>

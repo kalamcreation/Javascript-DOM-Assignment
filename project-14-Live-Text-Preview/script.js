@@ -9,39 +9,29 @@ const wordCount = document.getElementById("wordCount");
 const clearBtn = document.getElementById("clearBtn");
 
 textInput.addEventListener("input", () => {
+  const text = textInput.value;
 
-    const text = textInput.value;
+  if (text.trim() === "") {
+    previewText.innerText = "Type Something...";
+  } else {
+    previewText.innerText = text;
+  }
 
-    if (text.trim() === "") {
+  charCount.innerText = text.length;
 
-        previewText.innerText = "Type Something...";
+  const words = text.trim() === "" ? 0 : text.trim().split(/\s+/).length;
 
-    } else {
-
-        previewText.innerText = text;
-
-    }
-
-    charCount.innerText = text.length;
-
-    const words = text.trim() === ""
-        ? 0
-        : text.trim().split(/\s+/).length;
-
-    wordCount.innerText = words;
-
+  wordCount.innerText = words;
 });
 
 clearBtn.addEventListener("click", () => {
+  textInput.value = "";
 
-    textInput.value = "";
+  previewText.innerText = "Type Something...";
 
-    previewText.innerText = "Type Something...";
+  charCount.innerText = 0;
 
-    charCount.innerText = 0;
+  wordCount.innerText = 0;
 
-    wordCount.innerText = 0;
-
-    textInput.focus();
-
+  textInput.focus();
 });

@@ -1,61 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
 
-<head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Student Result Calculator</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-</head>
-
-<body>
-
+  <body>
     <div class="container">
+      <div class="card">
+        <h1>🎓 Student Result Calculator</h1>
 
-        <div class="card">
+        <input
+          type="number"
+          id="bangla"
+          placeholder="Bangla Marks"
+          min="0"
+          max="100"
+        />
 
-            <h1>🎓 Student Result Calculator</h1>
+        <input
+          type="number"
+          id="english"
+          placeholder="English Marks"
+          min="0"
+          max="100"
+        />
 
-            <input type="number" id="bangla" placeholder="Bangla Marks" min="0" max="100">
+        <input
+          type="number"
+          id="math"
+          placeholder="Math Marks"
+          min="0"
+          max="100"
+        />
 
-            <input type="number" id="english" placeholder="English Marks" min="0" max="100">
+        <button id="calculateBtn">Calculate Result</button>
 
-            <input type="number" id="math" placeholder="Math Marks" min="0" max="100">
+        <div class="result">
+          <h2 id="total">Total : 0</h2>
 
-            <button id="calculateBtn">
-                Calculate Result
-            </button>
+          <h2 id="average">Average : 0</h2>
 
-            <div class="result">
+          <h2 id="percentage">Percentage : 0%</h2>
 
-                <h2 id="total">Total : 0</h2>
+          <h2 id="grade">Grade : -</h2>
 
-                <h2 id="average">Average : 0</h2>
+          <h2 id="status">Status : -</h2>
 
-                <h2 id="percentage">Percentage : 0%</h2>
-
-                <h2 id="grade">Grade : -</h2>
-
-                <h2 id="status">Status : -</h2>
-
-                <h2 id="remarks">Remarks : -</h2>
-
-            </div>
-
+          <h2 id="remarks">Remarks : -</h2>
         </div>
-
+      </div>
     </div>
 
     <script src="script.js"></script>
-
-</body>
-
+  </body>
 </html>

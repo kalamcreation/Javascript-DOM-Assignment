@@ -8,102 +8,76 @@ const copyBtn = document.getElementById("copyBtn");
 
 const strengthText = document.getElementById("strengthText");
 
-function togglePassword(){
+function togglePassword() {
+  if (password.type === "password") {
+    password.type = "text";
 
-if(password.type==="password"){
+    toggleBtn.innerText = "🙈";
 
-password.type="text";
+    showPassword.checked = true;
+  } else {
+    password.type = "password";
 
-toggleBtn.innerText="🙈";
+    toggleBtn.innerText = "👁";
 
-showPassword.checked=true;
-
+    showPassword.checked = false;
+  }
 }
 
-else{
+toggleBtn.addEventListener("click", togglePassword);
 
-password.type="password";
+showPassword.addEventListener("change", togglePassword);
 
-toggleBtn.innerText="👁";
+copyBtn.addEventListener("click", () => {
+  if (password.value === "") {
+    alert("Please enter a password.");
 
-showPassword.checked=false;
+    return;
+  }
 
-}
+  navigator.clipboard.writeText(password.value);
 
-}
+  copyBtn.innerText = "✔ Copied";
 
-toggleBtn.addEventListener("click",togglePassword);
-
-showPassword.addEventListener("change",togglePassword);
-
-copyBtn.addEventListener("click",()=>{
-
-if(password.value===""){
-
-alert("Please enter a password.");
-
-return;
-
-}
-
-navigator.clipboard.writeText(password.value);
-
-copyBtn.innerText="✔ Copied";
-
-setTimeout(()=>{
-
-copyBtn.innerText="📋 Copy";
-
-},1500);
-
+  setTimeout(() => {
+    copyBtn.innerText = "📋 Copy";
+  }, 1500);
 });
 
-password.addEventListener("input",()=>{
+password.addEventListener("input", () => {
+  const value = password.value;
 
-const value=password.value;
+  let strength = "Weak";
 
-let strength="Weak";
+  let color = "red";
 
-let color="red";
+  let score = 0;
 
-let score=0;
+  if (value.length >= 8) score++;
 
-if(value.length>=8) score++;
+  if (/[A-Z]/.test(value)) score++;
 
-if(/[A-Z]/.test(value)) score++;
+  if (/[a-z]/.test(value)) score++;
 
-if(/[a-z]/.test(value)) score++;
+  if (/[0-9]/.test(value)) score++;
 
-if(/[0-9]/.test(value)) score++;
+  if (/[^A-Za-z0-9]/.test(value)) score++;
 
-if(/[^A-Za-z0-9]/.test(value)) score++;
+  if (score <= 2) {
+    strength = "Weak";
 
-if(score<=2){
+    color = "red";
+  } else if (score <= 4) {
+    strength = "Medium";
 
-strength="Weak";
+    color = "orange";
+  } else {
+    strength = "Strong";
 
-color="red";
+    color = "green";
+  }
 
-}
+  strengthText.innerText = strength;
 
-else if(score<=4){
-
-strength="Medium";
-
-color="orange";
-
-}
-
-else{
-
-strength="Strong";
-
-color="green";
-
-}
-
-strengthText.innerText=strength;
-
-strengthText.style.color=color;
-
+  strengthText.style.color = color;
 });
